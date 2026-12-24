@@ -3,7 +3,7 @@ name: 日本郵便お知らせ監視
 on:
   schedule:
     # 毎時17分（日本時間も毎時17分）に実行。GitHub の混雑で数分〜十数分遅れることがあります。
-    - cron: "30 23 * * *"
+        - cron: "17 * * * *"
   workflow_dispatch: {}   # Actions 画面から手動実行もできる
 
 permissions:
